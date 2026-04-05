@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kids Learning App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>🌈 Kids Learning World 🌈</header>
+
+<div class="menu">
+    <button onclick="show('quiz')">🧠 Quiz</button>
+    <button onclick="show('game')">🍎 Fruit Game</button>
+    <button onclick="show('draw')">🔢 Draw</button>
+    <button onclick="show('score')">🏆 Score</button>
+</div>
+
+<!-- QUIZ -->
+<section id="quiz" class="active">
+    <h2>Quiz Time</h2>
+    <p id="question"></p>
+    <div id="options"></div>
+    <p id="quizResult"></p>
+    <p id="liveScore">Score: 0</p>
+</section>
+
+<!-- GAME -->
+<section id="game">
+    <h2>🍓 Fruit Learning Game</h2>
+
+   <img id="fruitImage" width="150"><br><br>
+
+    <input type="text" id="fruitInput" placeholder="Enter fruit name">
+    <button onclick="checkFruit()">Submit</button>
+
+    <p id="fruitResult"></p>
+    <p id="fruitScore">Score: 0</p>
+</section>
+
+<!-- DRAW -->
+<section id="draw">
+    <h2>🔢 Draw the Number</h2>
+
+    <h1 id="targetNumber">1</h1>
+    <p>Draw this number</p>
+
+    <canvas id="canvas" width="300" height="300"></canvas><br><br>
+
+    <button onclick="nextNumber()">Next Number</button>
+    <button onclick="clearCanvas()">Clear</button>
+</section>
+
+<!-- SCORE -->
+<section id="score">
+    <h2>🏆 Full Performance Report</h2>
+
+    <h3>🧠 Quiz</h3>
+    <p id="quizScore">Score: 0</p>
+    <p id="quizCorrect">Correct: 0</p>
+    <p id="quizWrong">Wrong: 0</p>
+
+    <h3>🍎 Fruit Game</h3>
+    <p id="fruitGameScore">Score: 0</p>
+    <p id="fruitCorrect">Correct: 0</p>
+    <p id="fruitWrong">Wrong: 0</p>
+
+    <hr>
+
+    <h2>🎯 Total</h2>
+    <p id="totalScore">Total Score: 0</p>
+    <p id="totalCorrect">Total Correct: 0</p>
+    <p id="totalWrong">Total Wrong: 0</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

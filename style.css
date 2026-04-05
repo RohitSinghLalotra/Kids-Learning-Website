@@ -1,0 +1,150 @@
+body {
+    font-family: 'Comic Sans MS', cursive;
+    background: #d1fae5;
+    margin: 0;
+    text-align: center;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    background: #6ee7b7;
+    border-radius: 50%;
+    opacity: 0.2;
+    top: -70px;
+    right: -70px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    width: 180px;
+    height: 180px;
+    background: #34d399;
+    border-radius: 50%;
+    opacity: 0.15;
+    bottom: -50px;
+    left: -50px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* HEADER */
+header {
+    background: #34d399;
+    padding: 20px;
+    font-size: 28px;
+    color: #fff;
+    border-bottom: 3px solid #6ee7b7;
+    position: relative;
+    z-index: 1;
+}
+
+/* MENU */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+    padding: 20px 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.menu button {
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    background: #a7f3d0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #065f46;
+    font-family: 'Comic Sans MS', cursive;
+}
+
+.menu button:hover {
+    background: #6ee7b7;
+    transform: scale(1.05);
+    color: #064e3b;
+}
+
+/* SECTIONS */
+section {
+    display: none;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    max-width: 500px;
+    background: #f0fdf4;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(52, 211, 153, 0.15);
+    border: 1.5px solid #a7f3d0;
+    position: relative;
+    z-index: 1;
+}
+
+.active {
+    display: block;
+}
+
+/* QUIZ OPTIONS */
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#options button {
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: #a7f3d0;
+    cursor: pointer;
+    font-size: 15px;
+    color: #065f46;
+    font-family: 'Comic Sans MS', cursive;
+    transition: 0.2s;
+}
+
+#options button:hover {
+    background: #6ee7b7;
+}
+
+#quizResult {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #065f46;
+}
+
+/* GAME */
+#game input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #6ee7b7;
+    font-family: 'Comic Sans MS', cursive;
+    outline: none;
+}
+
+#game input:focus {
+    border-color: #34d399;
+}
+
+/* DRAW */
+canvas {
+    border: 2px solid #6ee7b7;
+    border-radius: 10px;
+    background: #fff;
+}
+
+#targetNumber {
+    font-size: 60px;
+    color: #059669;
+}
